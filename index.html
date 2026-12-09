@@ -1127,6 +1127,7 @@ wz.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'
 document.querySelectorAll('[data-mine]').forEach(b=>b.addEventListener('click',openW));
 document.getElementById('demo').addEventListener('click',async()=>{try{localStorage.removeItem('ml_cfg');await IDB.clear()}catch(_){}location.replace(location.pathname)});
 if(location.hash==='#setup')openW();
+addEventListener('hashchange',()=>{if(location.hash==='#setup'&&wz.hidden)openW()});
 (async()=>{try{const av=await IDB.get('avatar');if(av)ROOT.style.setProperty('--avatar',`url(${URL.createObjectURL(av)})`);
  const cv=await IDB.get('covers');if(cv&&cv.length)COV=cv.map(b=>URL.createObjectURL(b));
  const clip=await IDB.get('clip');if(clip)startLive(URL.createObjectURL(clip))}catch(e){console.warn(e)}})();
