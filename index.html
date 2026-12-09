@@ -66,6 +66,7 @@ h2{font-size:clamp(34px,5vw,52px)}
 .ctas{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 14px}
 .cta{min-height:48px;padding:0 22px;border:0;border-radius:10px;background:var(--b);color:#fff;font:800 16px var(--f);cursor:pointer;box-shadow:0 0 18px rgb(from var(--b) r g b / .55)}
 .cta:hover{filter:brightness(1.1)}.cta:disabled{opacity:.6}
+.ghost.dl{display:inline-flex;align-items:center;text-decoration:none}
 .ghost{min-height:48px;padding:0 18px;border:1px solid rgba(255,255,255,.3);border-radius:10px;background:transparent;color:var(--w);font:700 15px var(--f);cursor:pointer}
 .ghost:disabled{opacity:.35}
 .chip-b.mine{background:var(--b);border-color:var(--b);color:#fff}
@@ -135,7 +136,7 @@ h2{font-size:clamp(34px,5vw,52px)}
   <h1 id="ttl"></h1>
   <p class="sub">See it move. Copy the name. Drop it in the storyboard.</p>
   <p class="lead">Every graphic plays in a 9:16 frame. Tap a name to copy it, then write it in a storyboard note, like "use orbit here", and Claude builds it into the reel.</p>
-  <div class="ctas"><button class="cta" type="button" data-mine>Make it mine</button><button class="ghost" id="demo" type="button" hidden>Back to the demo</button></div>
+  <div class="ctas"><button class="cta" type="button" data-mine>Make it mine</button><a class="ghost dl" href="https://github.com/Arturojohnson327/ajc-motion-library/archive/refs/heads/main.zip" download>Download for Claude</a><button class="ghost" id="demo" type="button" hidden>Back to the demo</button></div>
   <p class="note" id="note"></p>
 </header>
 

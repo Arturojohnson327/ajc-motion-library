@@ -20,6 +20,14 @@ To use an effect, tap its name to copy it, then write it in your storyboard note
 - **Best clip:** good light on your face, a background that isn't the same color as your shirt, your head and shoulders in frame.
 - Words and numbers in the previews are samples. Only put real numbers in your reels.
 
+## Or put it in your Claude (one download)
+
+1. **Download:** https://github.com/Arturojohnson327/ajc-motion-library/archive/refs/heads/main.zip
+2. Unzip it, open Claude, click **+** → **Add folder**, and pick the folder.
+3. Paste: `Read CLAUDE.md in this folder and set up my motion library. Ask me one question at a time.`
+
+Full steps are in `START-HERE.md`. All 100 effect names are in `EFFECTS.md`.
+
 ## Optional: your own copy
 
 Want your own link with your settings built in?
